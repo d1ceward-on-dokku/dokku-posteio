@@ -4,6 +4,13 @@
 
 # Poste.io plugin for Dokku (v1.8.2)
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> I no longer use Poste.io or Dokku, so I can't test changes or releases anymore. Issues and pull requests will not be reviewed.
+>
+> The plugin should keep working as-is with v1.8.2 (Poste.io 2.5.12), but use it at your own risk. If you want to keep it alive, feel free to fork it. Thanks to everyone who used and contributed to it!
+
 ### What is Poste.io?
 
 Poste.io is an full featured email server runing in a docker container. Read more at the [poste.io](https://poste.io/) website.
